@@ -339,7 +339,7 @@ class TabCorr:
                 break
             elif xyz != 'xyz':
                 tpcf_matrix += compute_tpcf_matrix(
-                    mode, pos, tpcf, period, tpcf_args, tpcf_kwargs,
+                    tpcf, mode, pos, period, tpcf_args, tpcf_kwargs,
                     n_jobs=n_jobs, verbose=verbose)[0]
 
         if project_xyz and mode == 'auto':

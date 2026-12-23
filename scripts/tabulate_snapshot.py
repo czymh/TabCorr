@@ -200,7 +200,7 @@ def main():
         kwargs = dict(
             mode=mode, cens_prof_model=cens_prof_model,
             sats_prof_model=sats_prof_model, verbose=True,
-            num_threads=multiprocessing.cpu_count(),
+            n_jobs=multiprocessing.cpu_count(),
             sats_per_prim_haloprop=config['sats_per_prim_haloprop'],
             project_xyz=True, prim_haloprop_bins=prim_haloprop_bins,
             prim_haloprop_key=prim_haloprop_key,
